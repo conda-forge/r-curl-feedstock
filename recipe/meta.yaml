@@ -3,7 +3,7 @@
 
 package:
   name: r-curl
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
     - patches/0001-min-win-libs.patch
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
